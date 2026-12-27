@@ -18,29 +18,27 @@
 </table>
 
 ### ⚡ Recent Activity
-<h4>Connect with me:</h4>
+### Connect with me:
+
 <p>
-    <a href="https://github.com/HimanshuKataria02" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-    </a>
-    <a href="https://www.linkedin.com/in/himanshu-kataria-02/" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <a href="mailto:himanshukataria72@gmail.com" target="_blank">
-        <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email">
-    </a>
+  <a href="https://github.com/HimanshuKataria02"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/himanshu-kataria-02/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:himanshukataria72@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-
-
 ### Languages and Tools:
-![PySpark](https://img.shields.io/badge/-PySpark-3776AB?style=flat-square&logo=pyspark)
-![SQL](https://img.shields.io/badge/-SQL-3776AB?style=flat-square&logo=SQL)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb)
 
+<p>
+  <img src="https://api.iconify.design/mdi/database.svg?color=%234479A1" alt="SQL" title="SQL" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/apachespark/apachespark-original.svg" alt="Apache Spark" title="Apache Spark" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks" title="Databricks" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@fabric-msft/svg-icons@13.0.0/svg/fabric_48_color.svg" alt="Microsoft Fabric" title="Microsoft Fabric" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
+</p>
 
 <!--
 <h4>My Github Stats:</h4>
