@@ -1,5 +1,5 @@
 <h1 align="center">Hey, I'm Himanshu Kataria</h1>
-<h3 align="center">Data Engineer | B.Tech (CSE), MAIT Delhi</h3>
+<h3 align="center">Data Engineer | Polestar Analytics | B.Tech (CSE), MAIT Delhi</h3>
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
@@ -12,7 +12,7 @@
       </ul>
     </td>
     <td style="vertical-align: top;">
-      <img src="https://github.com/HimanshuKataria02/Profile/blob/main/image.png" alt="gif_boy_coding" width="200" style="display: block;">
+      <img src="https://raw.githubusercontent.com/HimanshuKataria02/Profile/main/image.png" alt="Person coding" width="200" style="display: block;">
     </td>
   </tr>
 </table>
@@ -22,7 +22,7 @@
 
 <p>
   <a href="https://github.com/HimanshuKataria02"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/himanshu-kataria-02/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI+PHBhdGggZD0iTTExNiAzSDEyYTguOTEgOC45MSAwIDAwLTkgOC44djEwNC40MmE4LjkxIDguOTEgMCAwMDkgOC43OGgxMDRhOC45MyA4LjkzIDAgMDA5LTguODFWMTEuNzdBOC45MyA4LjkzIDAgMDAxMTYgM3pNMzkuMTcgMTA3SDIxLjA2VjQ4LjczaDE4LjExem0tOS02Ni4yMWExMC41IDEwLjUgMCAxMTEwLjQ5LTEwLjUgMTAuNSAxMC41IDAgMDEtMTAuNTQgMTAuNDh6TTEwNyAxMDdIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M1Y0OC43M2gxNy4zNnY4aC4yNGMyLjQyLTQuNTggOC4zMi05LjQxIDE3LjEzLTkuNDFDMTAzLjYgNDcuMjggMTA3IDU5LjM1IDEwNyA3NXoiLz48L3N2Zz4=" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/himanshu-kataria-02/"><img src="https://raw.githubusercontent.com/HimanshuKataria02/Profile/main/linkedin.svg" alt="LinkedIn"></a>
   <a href="mailto:himanshukataria72@gmail.com"><img src="https://img.shields.io/badge/Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail"></a>
 </p>
 
