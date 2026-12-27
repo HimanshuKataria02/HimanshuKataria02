@@ -36,6 +36,7 @@
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="40" height="40">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/@fabric-msft/svg-icons@13.0.0/svg/fabric_48_color.svg" alt="Microsoft Fabric" title="Microsoft Fabric" width="40" height="40">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40">&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/npm/@fabric-msft/svg-icons@13.0.0/svg/power_bi_48_color.svg" alt="Power BI" title="Power BI" width="40" height="40">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
 </p>
