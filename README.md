@@ -66,20 +66,72 @@
   <a href="mailto:himanshukataria72@gmail.com"><img src="https://img.shields.io/badge/Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail"></a>
 </p>
 
-### Languages and Tools:
+<h3>Languages and Tools:</h3>
 
-<p>
-  <img src="https://api.iconify.design/mdi/database.svg?color=%234479A1" alt="SQL" title="SQL" width="40" height="40">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/apachespark/apachespark-original.svg" alt="Apache Spark" title="Apache Spark" width="40" height="40">&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks" title="Databricks" width="40" height="40">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/azure/azure-original.svg" alt="Azure" title="Azure" width="40" height="40">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/@fabric-msft/svg-icons@13.0.0/svg/fabric_48_color.svg" alt="Microsoft Fabric" title="Microsoft Fabric" width="40" height="40">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40">&nbsp;&nbsp;
-    <img src="https://cdn.jsdelivr.net/npm/@fabric-msft/svg-icons@13.0.0/svg/power_bi_48_color.svg" alt="Power BI" title="Power BI" width="40" height="40">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
-</p>
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td>
+      <img src="https://api.iconify.design/mdi/database.svg?color=%234479A1" alt="SQL" title="SQL" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/pandas/7A6FE0" alt="pandas" title="pandas" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="40" height="40">&nbsp;&nbsp;
+      <!-- <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/apachespark/apachespark-original.svg" alt="PySpark" title="PySpark" width="40" height="40"> -->
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases &amp; Warehousing</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SSMS" title="Microsoft SSMS" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/snowflake/29B5E8" alt="Snowflake" title="Snowflake" width="40" height="40">&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <td><b>Big Data &amp; Streaming</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/apachespark/apachespark-original.svg" alt="Apache Spark" title="Apache Spark" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/apachekafka/808080" alt="Apache Kafka" title="Apache Kafka" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/databricks/FF3621" alt="Databricks" title="Databricks" width="40" height="40">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; Platforms</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/azure/azure-original.svg" alt="Microsoft Azure" title="Azure" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/@fabric-msft/svg-icons@13.0.0/svg/data_factory_48_color.svg" alt="Azure Data Factory" title="Azure Data Factory" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://chantifiedlens.github.io/images/00606-icon-service-Azure-Synapse-Analytics.svg" alt="Azure Synapse Analytics" title="Azure Synapse Analytics" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/@fabric-msft/svg-icons@13.0.0/svg/fabric_48_color.svg" alt="Microsoft Fabric" title="Microsoft Fabric" width="40" height="40">
+    </td>
+  </tr>
+  <tr>
+    <td><b>BI &amp; Reporting</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/@fabric-msft/svg-icons@13.0.0/svg/power_bi_48_color.svg" alt="Power BI" title="Power BI" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/qlik/009848" alt="Qlik Sense" title="Qlik Sense" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://api.iconify.design/vscode-icons/file-type-excel.svg" alt="Microsoft Excel" title="Microsoft Excel" width="40" height="40">
+    </td>
+  </tr>
+  <tr>
+    <td><b>DevOps &amp; Tools</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" title="Kubernetes" width="40" height="40">
+    </td>
+  </tr>
+    <tr>
+    <td><b>AI Coding Tools</b></td>
+    <td>
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claudecode-color.svg" alt="Claude Code" title="Claude Code" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/codex-color.svg" alt="Codex" title="Codex" width="40" height="40">&nbsp;&nbsp;
+      <img src="https://cdn.simpleicons.org/githubcopilot/8957E5" alt="GitHub Copilot" title="GitHub Copilot" width="40" height="40">
+    </td>
+  </tr>
+</table>
 
 <!--
 <h4>My Github Stats:</h4>
